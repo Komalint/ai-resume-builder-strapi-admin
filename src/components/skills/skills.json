@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_skills_skills",
+  "info": {
+    "displayName": "Skills",
+    "icon": "command"
+  },
+  "options": {},
+  "attributes": {
+    "category": {
+      "type": "string"
+    },
+    "items": {
+      "type": "json"
+    }
+  },
+  "config": {}
+}

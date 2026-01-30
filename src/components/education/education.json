@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_education_educations",
+  "info": {
+    "displayName": "Education",
+    "icon": "book"
+  },
+  "options": {},
+  "attributes": {
+    "institute": {
+      "type": "string"
+    },
+    "degree": {
+      "type": "string"
+    },
+    "stream": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "state": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "score": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
